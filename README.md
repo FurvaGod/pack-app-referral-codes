@@ -1,0 +1,37 @@
+# Pack app referral codes (checked by hand, December 2026)
+
+Referral and invite codes for card pack and mystery box apps, each with what it gets a new player, where it goes and the catch. Every code is checked by hand in the app, and the date of the last check is next to it. The full steps for each one are on [GrailCodes](https://grailcodes.com).
+
+These are my own codes: I may get a bonus when you use one. That doesn't change what you get. 18+ (or the age of majority where you live), US only unless the app says otherwise.
+
+| App | Code | What a new player gets | Catch | Checked |
+| --- | --- | --- | --- | --- |
+| Packed | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-11-29 |
+| IcyBox | `W6X0C3` | $5 in credit at signup, and 5% off your first box | Not cards: watches and bags, so resale is slower if you ship | 2026-11-30 |
+| Coverd Packs | `JB59GY` | A free pack at sign-up; it opens after you add $10 | The app doesn't say which pack the free one is | 2026-11-30 |
+| Packz | `UINV4KRQ` | A scratch card worth $7 or $100 in Bonus Funds after your first pack ($5 minimum) | Bonus Funds only buy packs and can't be withdrawn directly | 2026-11-30 |
+| CrownCards | `5X4FKXRJ` | A bonus pack with a $3 to $1,000 card after a $20 deposit | Deposit first, then enter the code | 2026-11-30 |
+
+## Packed referral code: HMZL7V
+
+Get Packed: Rip Packs, Pull Grails from the App Store (or through the invite link, https://playpacked.onelink.me/vPDF/HMZL7V), and enter `HMZL7V` where the app asks for a referral or invite code during signup, before you rip anything. A free Basic pack comes once you've ripped $25 of packs, and a free Bronze pack at $200. Nothing arrives at signup. [Full steps](https://grailcodes.com/codes/packed)
+
+## IcyBox promo code: W6X0C3
+
+Type `W6X0C3` in the referral code field when you sign up: $5 in credit lands on your account, plus 5% off your first box. IcyBox is mystery boxes of watches and bags, not cards. [Full steps](https://grailcodes.com/codes/icybox)
+
+## Coverd Packs invite code: JB59GY
+
+Coverd Packs (also searched as "Covered Packs") is an iPhone app for card packs from $1, backed by real graded cards. Enter `JB59GY` as the invite code when you sign up and a free pack is waiting; it opens once you've added $10. A buyback pays into your Coverd balance, which buys packs and can't be cashed out. [Full steps](https://grailcodes.com/codes/coverd-packs)
+
+## Packz referral code: UINV4KRQ
+
+Packz' Sweat-Free first pack needs no code. What the code adds: enter `UINV4KRQ` in the signup form's "affiliate code or referral code" field before you buy anything, and after your first pack ($5 or more) a scratch card worth $7 or $100 in Bonus Funds lands. Bonus Funds only buy packs; a card you rip with them and sell back is withdrawable. [Full steps](https://grailcodes.com/codes/packz)
+
+## CrownCards promo code: 5X4FKXRJ
+
+Crown Cards and CrownCards are the same app. Deposit $20 first, then open the Refer tab and type `5X4FKXRJ` at the top: a bonus pack with a card worth $3 to $1,000 lands. Enter it before the deposit and the bonus pack is lost. [Full steps](https://grailcodes.com/codes/crowncards)
+
+---
+
+Codes get capped and terms change. If one stops working, [report it](https://grailcodes.com/report) and it's fixed on the next check.
