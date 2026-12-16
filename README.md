@@ -6,10 +6,10 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 
 | App | Code | What a new player gets | Catch | Checked |
 | --- | --- | --- | --- | --- |
-| Packed | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-11-29 |
-| IcyBox | `W6X0C3` | $5 in credit at signup, and 5% off your first box | Not cards: watches and bags, so resale is slower if you ship | 2026-11-30 |
-| Coverd Packs | `JB59GY` | A free pack at sign-up; it opens after you add $10 | The app doesn't say which pack the free one is | 2026-11-30 |
-| Packz | `UINV4KRQ` | A scratch card worth $7 or $100 in Bonus Funds after your first pack ($5 minimum) | Bonus Funds only buy packs and can't be withdrawn directly | 2026-11-30 |
+| Packed | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-12-16 |
+| IcyBox | `W6X0C3` | $5 in credit at signup, and 5% off your first box | Not cards: watches and bags, so resale is slower if you ship | 2026-12-16 |
+| Coverd Packs | `JB59GY` | A free pack at sign-up; it opens after you add $10 | The app doesn't say which pack the free one is | 2026-12-16 |
+| Packz | `UINV4KRQ` | A scratch card worth $7 or $100 in Bonus Funds after your first pack ($5 minimum) | Bonus Funds only buy packs and can't be withdrawn directly | 2026-12-16 |
 | CrownCards | `5X4FKXRJ` | A bonus pack with a $3 to $1,000 card after a $20 deposit | Deposit first, then enter the code | 2026-11-30 |
 
 ## Packed referral code: HMZL7V
