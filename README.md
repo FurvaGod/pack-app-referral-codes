@@ -9,20 +9,25 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 | Packed | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-12-16 |
 | IcyBox | `W6X0C3` | $5 in credit at signup, and 5% off your first box | Not cards: watches and bags, so resale is slower if you ship | 2026-12-16 |
 | Coverd Packs | `JB59GY` | A free pack at sign-up; it opens after you add $10 | The app doesn't say which pack the free one is | 2026-12-16 |
+| Arena Club | `22HZXMGQNVRM` (applied by [the referral link](https://arenaclub.com/r/22HZXMGQNVRM)) | Up to $100 in ArenaCash on your first Slab Pack, bought within 14 days | ArenaCash only buys Slab Packs and Time Boxes and can't be withdrawn | 2026-12-16 |
 | Packz | `UINV4KRQ` | A scratch card worth $7 or $100 in Bonus Funds after your first pack ($5 minimum) | Bonus Funds only buy packs and can't be withdrawn directly | 2026-12-16 |
 | CrownCards | `5X4FKXRJ` | A bonus pack with a $3 to $1,000 card after a $20 deposit | Deposit first, then enter the code | 2026-11-30 |
 
-## Packed referral code: HMZL7V
+## Packed promo code (referral code): HMZL7V
 
-Get Packed: Rip Packs, Pull Grails from the App Store (or through the invite link, https://playpacked.onelink.me/vPDF/HMZL7V), and enter `HMZL7V` where the app asks for a referral or invite code during signup, before you rip anything. A free Basic pack comes once you've ripped $25 of packs, and a free Bronze pack at $200. Nothing arrives at signup. [Full steps](https://grailcodes.com/codes/packed)
+Packed promo code HMZL7V: you don't need a code to sign up, but the free packs, worth up to $50, only come with one. Get Packed: Rip Packs, Pull Grails from the App Store (or through the invite link, https://playpacked.onelink.me/vPDF/HMZL7V), and enter `HMZL7V` where the app asks for a referral or invite code during signup, before you rip anything. A free Basic pack comes once you've ripped $25 of packs, and a free Bronze pack at $200. Nothing arrives at signup. [Full steps](https://grailcodes.com/codes/packed)
 
 ## IcyBox promo code: W6X0C3
 
 Type `W6X0C3` in the referral code field when you sign up: $5 in credit lands on your account, plus 5% off your first box. IcyBox is mystery boxes of watches and bags, not cards. [Full steps](https://grailcodes.com/codes/icybox)
 
-## Coverd Packs invite code: JB59GY
+## Coverd Packs referral code (invite code): JB59GY
 
-Coverd Packs (also searched as "Covered Packs") is an iPhone app for card packs from $1, backed by real graded cards. Enter `JB59GY` as the invite code when you sign up and a free pack is waiting; it opens once you've added $10. A buyback pays into your Coverd balance, which buys packs and can't be cashed out. [Full steps](https://grailcodes.com/codes/coverd-packs)
+Coverd Packs referral code JB59GY: the app calls it an invite code. Coverd Packs (also searched as "Covered Packs") is an iPhone app for Pokemon, One Piece and sports card packs from $1, backed by real graded cards. Enter `JB59GY` as the invite code when you sign up and a free pack is waiting; it opens once you've added $10. A buyback pays into your Coverd balance, which buys packs and can't be cashed out. [Full steps](https://grailcodes.com/codes/coverd-packs)
+
+## Arena Club referral code: 22HZXMGQNVRM
+
+Yes, Arena Club has a referral program: Refer a Friend, in its Terms of Service. My referral link, https://arenaclub.com/r/22HZXMGQNVRM, applies Arena Club referral code `22HZXMGQNVRM` for you, since the app has no field to type one in. Open the link, tap Accept invite and sign up, then buy your first Slab Pack within 14 days for up to $100 in ArenaCash, which unlocks once that purchase settles. New accounts only, one new-user offer per person. It's my referral link, so I may get a bonus, a reward from Arena Club, when you sign up through it. [Full steps](https://grailcodes.com/codes/arena-club)
 
 ## Packz referral code: UINV4KRQ
 
