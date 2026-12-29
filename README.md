@@ -12,9 +12,10 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 | Arena Club | `22HZXMGQNVRM` (applied by [the referral link](https://arenaclub.com/r/22HZXMGQNVRM)) | Up to $200 in pack discount tokens after your first pack of $25 or more, bought within 14 days | The amount follows the first pack's price: $25 gets $5, and $200 takes a $1,000 pack | 2026-12-16 |
 | Packz | `UINV4KRQ` | A scratch card worth $7 or $100 in Bonus Funds after your first pack ($5 minimum) | Bonus Funds only buy packs and can't be withdrawn directly | 2026-12-16 |
 | CrownCards | `GRAILCODES` | 5 bonus packs, each with a $3 to $1,000 card, after a $20 deposit | Enter the code first, then deposit | 2026-12-28 |
-| Vaultr | `goldenhit778` (or [the referral link](https://vaultr.pro/i/goldenhit778)) | A free Dawn pack, Vaultr's $5 pack, once you've deposited $25 and ripped $50 of packs (from December 30, 2026) | A deposit alone doesn't count, and free-pack cards sell back for Vaultr Credit, not cash | 2026-11-17 |
-| Fast Rips | `MWWGTT3` | A free card pack for you and for the friend who invited you, per the app's invite text | Which pack, its value and whether you must buy first aren't published | 2026-11-17 |
+| Vaultr | `goldenhit778` (or [the referral link](https://vaultr.pro/i/goldenhit778)) | A free Dawn pack, Vaultr's $5 pack, once you've deposited $25 and ripped $50 of packs (from December 30, 2026) | A deposit alone doesn't count, and free-pack cards sell back for Vaultr Credit, not cash | 2026-12-25 |
+| Fast Rips | `MWWGTT3` | A free card pack for you and for the friend who invited you, per the app's invite text | Which pack, its value and whether you must buy first aren't published | 2026-12-25 |
 | IcyBox Rips | `GRAILCODES` | A free pack for joining | Enter it at signup or within 7 days; the app doesn't say which pack | 2026-12-29 |
+| Fortune Rips | `LY3IP83` | A free Bronze Pack, paid as bonus credit, once you've deposited $20 | Enter the code first; the pack comes as bonus credit, not cash, and the app doesn't say its value | 2026-12-29 |
 
 ## Packed rip app promo code (referral code): HMZL7V
 
@@ -40,6 +41,8 @@ Packz' Sweat-Free first pack needs no code. What the code adds: enter `UINV4KRQ`
 
 Crown Cards and CrownCards are the same app. Enter `GRAILCODES` at signup, or in the Refer tab, then deposit $20: 5 bonus packs land, each with a card worth $3 to $1,000. Deposit before the code goes in and the bonus packs are lost. [Full steps](https://grailcodes.com/codes/crowncards)
 
+Sponsored by CrownCards LLC. Void where prohibited by law. See [T&Cs](https://www.crowncards.io/legal/terms). 18+. Crown Cards is a form of digital blind box purchasing and intended for entertainment purposes only. Please purchase responsibly and only within your means.
+
 ## Vaultr promo code (referral code): goldenhit778
 
 Vaultr promo code goldenhit778: it's a referral code, and it gets you a free Dawn pack, Vaultr's $5 pack. Sign up through the referral link, https://vaultr.pro/i/goldenhit778, and there's nothing to type; signed up somewhere else, such as the iPhone app, enter `goldenhit778` on Vaultr's Refer page or in Settings within 24 hours of signing up. The Dawn pack lands once you've deposited $25 and ripped $50 of packs (from December 30, 2026). Canada and the US only, 18+, Pokemon only. [Full steps](https://grailcodes.com/codes/vaultr)
@@ -51,6 +54,10 @@ Fast Rips referral code MWWGTT3: the app calls it an invite code, and it gets a 
 ## IcyBox Rips promo code (referral code): GRAILCODES
 
 IcyBox Rips, once called IcyPop, is a card pack app for Pokemon, One Piece and sports cards, separate from IcyBox. Enter `GRAILCODES` when you sign up, or within 7 days, for a free pack. US only, 18+. [Full steps](https://grailcodes.com/codes/icybox-rips)
+
+## Fortune Rips promo code (referral code): LY3IP83
+
+Fortune Rips promo code LY3IP83 gets you a free Bronze Pack, paid as bonus credit, once you've deposited $20. Open the Rewards tab, type `LY3IP83` where it says "Enter promo code", then make the deposit. The bonus credit can't be withdrawn. Fortune Rips sells digital packs that each hold a real graded Pokemon or One Piece card, on iPhone and at fortunerips.io. It isn't Fast Rips or Rips by Triumph, and their codes don't work in it. US only, not Nevada, 18+. [Full steps](https://grailcodes.com/codes/fortune-rips)
 
 ---
 
