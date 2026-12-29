@@ -11,7 +11,7 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 | Coverd Packs | `JB59GY` | A free pack at sign-up; it opens after you add $10 | The app doesn't say which pack the free one is | 2026-12-16 |
 | Arena Club | `22HZXMGQNVRM` (applied by [the referral link](https://arenaclub.com/r/22HZXMGQNVRM)) | Up to $100 in ArenaCash on your first Slab Pack, bought within 14 days | ArenaCash only buys Slab Packs and Time Boxes and can't be withdrawn | 2026-12-16 |
 | Packz | `UINV4KRQ` | A scratch card worth $7 or $100 in Bonus Funds after your first pack ($5 minimum) | Bonus Funds only buy packs and can't be withdrawn directly | 2026-12-16 |
-| CrownCards | `5X4FKXRJ` | 5 bonus packs, each with a $3 to $1,000 card, after a $20 deposit | Enter the code first, then deposit | 2026-12-07 |
+| CrownCards | `GRAILCODES` | 5 bonus packs, each with a $3 to $1,000 card, after a $20 deposit | Enter the code first, then deposit | 2026-12-28 |
 | Vaultr | `goldenhit778` (or [the referral link](https://vaultr.pro/i/goldenhit778)) | A free Lite pack, Vaultr's $10 pack, once you've deposited $25 and ripped $25 of packs | A deposit alone doesn't count, and free-pack cards sell back for Vaultr Credit, not cash | 2026-11-17 |
 | Fast Rips | `MWWGTT3` | A free card pack for you and for the friend who invited you, per the app's invite text | Which pack, its value and whether you must buy first aren't published | 2026-11-17 |
 
@@ -35,9 +35,9 @@ Yes, Arena Club has a referral program: Refer a Friend, in its Terms of Service.
 
 Packz' Sweat-Free first pack needs no code. What the code adds: enter `UINV4KRQ` in the signup form's "affiliate code or referral code" field before you buy anything, and after your first pack ($5 or more) a scratch card worth $7 or $100 in Bonus Funds lands. Bonus Funds only buy packs; a card you rip with them and sell back is withdrawable. [Full steps](https://grailcodes.com/codes/packz)
 
-## CrownCards promo code: 5X4FKXRJ
+## CrownCards promo code: GRAILCODES
 
-Crown Cards and CrownCards are the same app. Enter `5X4FKXRJ` at signup, or in the Refer tab, then deposit $20: 5 bonus packs land, each with a card worth $3 to $1,000. Deposit before the code goes in and the bonus packs are lost. [Full steps](https://grailcodes.com/codes/crowncards)
+Crown Cards and CrownCards are the same app. Enter `GRAILCODES` at signup, or in the Refer tab, then deposit $20: 5 bonus packs land, each with a card worth $3 to $1,000. Deposit before the code goes in and the bonus packs are lost. [Full steps](https://grailcodes.com/codes/crowncards)
 
 ## Vaultr promo code (referral code): goldenhit778
 
