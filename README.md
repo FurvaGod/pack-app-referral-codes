@@ -6,19 +6,19 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 
 | App | Code | What a new player gets | Catch | Checked |
 | --- | --- | --- | --- | --- |
-| Packed | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-12-16 |
+| [Packed](packed.md) | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-12-16 |
 | IcyBox | `W6X0C3` | $5 in credit at signup, and 5% off your first box | Not cards: watches and bags, so resale is slower if you ship | 2026-12-16 |
 | Coverd Packs | `JB59GY` | A free pack at sign-up; it opens after you add $10 | The app doesn't say which pack the free one is | 2026-12-16 |
-| Arena Club | `22HZXMGQNVRM` (applied by [the referral link](https://arenaclub.com/r/22HZXMGQNVRM)) | Up to $100 in ArenaCash on your first Slab Pack, bought within 14 days | ArenaCash only buys Slab Packs and Time Boxes and can't be withdrawn | 2026-12-16 |
+| Arena Club | `22HZXMGQNVRM` (applied by [the referral link](https://arenaclub.com/r/22HZXMGQNVRM)) | Up to $200 in pack discount tokens after your first pack of $25 or more, bought within 14 days | The amount follows the first pack's price: $25 gets $5, and $200 takes a $1,000 pack | 2026-12-16 |
 | Packz | `UINV4KRQ` | A scratch card worth $7 or $100 in Bonus Funds after your first pack ($5 minimum) | Bonus Funds only buy packs and can't be withdrawn directly | 2026-12-16 |
 | CrownCards | `GRAILCODES` | 5 bonus packs, each with a $3 to $1,000 card, after a $20 deposit | Enter the code first, then deposit | 2026-12-28 |
-| Vaultr | `goldenhit778` (or [the referral link](https://vaultr.pro/i/goldenhit778)) | A free Lite pack, Vaultr's $10 pack, once you've deposited $25 and ripped $25 of packs | A deposit alone doesn't count, and free-pack cards sell back for Vaultr Credit, not cash | 2026-11-17 |
+| Vaultr | `goldenhit778` (or [the referral link](https://vaultr.pro/i/goldenhit778)) | A free Dawn pack, Vaultr's $5 pack, once you've deposited $25 and ripped $50 of packs (from December 30, 2026) | A deposit alone doesn't count, and free-pack cards sell back for Vaultr Credit, not cash | 2026-11-17 |
 | Fast Rips | `MWWGTT3` | A free card pack for you and for the friend who invited you, per the app's invite text | Which pack, its value and whether you must buy first aren't published | 2026-11-17 |
 | IcyBox Rips | `GRAILCODES` | A free pack for joining | Enter it at signup or within 7 days; the app doesn't say which pack | 2026-12-29 |
 
-## Packed promo code (referral code): HMZL7V
+## Packed rip app promo code (referral code): HMZL7V
 
-Packed promo code HMZL7V: you don't need a code to sign up, but the free packs, worth up to $50, only come with one. Get Packed: Rip Packs, Pull Grails from the App Store (or through the invite link, https://playpacked.onelink.me/vPDF/HMZL7V), and enter `HMZL7V` where the app asks for a referral or invite code during signup, before you rip anything. A free Basic pack comes once you've ripped $25 of packs, and a free Bronze pack at $200. Nothing arrives at signup. [Full steps](https://grailcodes.com/codes/packed)
+Packed rip app promo code HMZL7V, my own referral code: you don't need a code to sign up, but the free packs, worth up to $50, only come with one. Get Packed: Rip Packs, Pull Grails from the App Store (or through the invite link, https://playpacked.onelink.me/vPDF/HMZL7V), and enter `HMZL7V` where the app asks for a referral or invite code during signup, or before your first deposit if you skipped it. A free Basic pack comes once you've ripped $25 of packs, and a free Bronze pack at $200. Nothing arrives at signup. [Packed questions answered](packed.md) and [full steps](https://grailcodes.com/codes/packed)
 
 ## IcyBox promo code: W6X0C3
 
@@ -26,11 +26,11 @@ Type `W6X0C3` in the referral code field when you sign up: $5 in credit lands on
 
 ## Coverd Packs referral code (invite code): JB59GY
 
-Coverd Packs referral code JB59GY: the app calls it an invite code. Coverd Packs (also searched as "Covered Packs") is an iPhone app for Pokemon, One Piece and sports card packs from $1, backed by real graded cards. Enter `JB59GY` as the invite code when you sign up and a free pack is waiting; it opens once you've added $10. A buyback pays into your Coverd balance, which buys packs and can't be cashed out. [Full steps](https://grailcodes.com/codes/coverd-packs)
+Coverd Packs referral code JB59GY: the app calls it an invite code. Coverd Packs (also searched as "Covered Packs") is an iPhone app for Pokemon, One Piece and sports card packs from $1, backed by real graded cards. Enter `JB59GY` as the invite code when you sign up and a free pack is waiting; it opens once you've added $10. A buyback pays into your Coverd balance, which you can withdraw to a bank account after an ID check. [Full steps](https://grailcodes.com/codes/coverd-packs)
 
 ## Arena Club referral code: 22HZXMGQNVRM
 
-Yes, Arena Club has a referral program: Refer a Friend, in its Terms of Service. My referral link, https://arenaclub.com/r/22HZXMGQNVRM, applies Arena Club referral code `22HZXMGQNVRM` for you, since the app has no field to type one in. Open the link, tap Accept invite and sign up, then buy your first Slab Pack within 14 days for up to $100 in ArenaCash, which unlocks once that purchase settles. New accounts only, one new-user offer per person. It's my referral link, so I may get a bonus, a reward from Arena Club, when you sign up through it. [Full steps](https://grailcodes.com/codes/arena-club)
+Yes, Arena Club has a referral program: Refer a Friend, in its Terms of Service. My referral link, https://arenaclub.com/r/22HZXMGQNVRM, applies Arena Club referral code `22HZXMGQNVRM` for you, since the app has no field to type one in. Open the link, tap Accept invite and sign up, then buy your first pack of $25 or more within 14 days for up to $200 in pack discount tokens. The amount follows that pack's price: $25 gets $5, and $200 takes a $1,000 pack. New accounts only, one new-user offer per person. It's my referral link, so I may get a bonus, a reward from Arena Club, when you sign up through it. [Full steps](https://grailcodes.com/codes/arena-club)
 
 ## Packz referral code: UINV4KRQ
 
@@ -42,7 +42,7 @@ Crown Cards and CrownCards are the same app. Enter `GRAILCODES` at signup, or in
 
 ## Vaultr promo code (referral code): goldenhit778
 
-Vaultr promo code goldenhit778: it's a referral code, and it gets you a free Lite pack, Vaultr's $10 pack. Sign up through the referral link, https://vaultr.pro/i/goldenhit778, and there's nothing to type; signed up somewhere else, such as the iPhone app, enter `goldenhit778` on Vaultr's Refer page or in Settings within 24 hours of signing up. The Lite pack lands once you've deposited $25 and ripped $25 of packs with it. Canada and the US only, 18+, Pokemon only. [Full steps](https://grailcodes.com/codes/vaultr)
+Vaultr promo code goldenhit778: it's a referral code, and it gets you a free Dawn pack, Vaultr's $5 pack. Sign up through the referral link, https://vaultr.pro/i/goldenhit778, and there's nothing to type; signed up somewhere else, such as the iPhone app, enter `goldenhit778` on Vaultr's Refer page or in Settings within 24 hours of signing up. The Dawn pack lands once you've deposited $25 and ripped $50 of packs (from December 30, 2026). Canada and the US only, 18+, Pokemon only. [Full steps](https://grailcodes.com/codes/vaultr)
 
 ## Fast Rips referral code (invite code): MWWGTT3
 
