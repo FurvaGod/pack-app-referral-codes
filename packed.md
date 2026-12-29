@@ -6,7 +6,7 @@
 
 **The catch:** nothing arrives at signup, and only packs you buy count toward the $25 and the $200.
 
-Code last checked in the app on 2026-12-16. Packed's terms last read on 2026-12-28. iPhone only, US, 18+.
+Code last checked in the app on 2026-12-29. Packed's terms last read on 2026-12-28. iPhone only, US, 18+.
 
 ## Where to enter it
 
