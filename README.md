@@ -14,6 +14,7 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 | CrownCards | `GRAILCODES` | 5 bonus packs, each with a $3 to $1,000 card, after a $20 deposit | Enter the code first, then deposit | 2026-12-28 |
 | Vaultr | `goldenhit778` (or [the referral link](https://vaultr.pro/i/goldenhit778)) | A free Lite pack, Vaultr's $10 pack, once you've deposited $25 and ripped $25 of packs | A deposit alone doesn't count, and free-pack cards sell back for Vaultr Credit, not cash | 2026-11-17 |
 | Fast Rips | `MWWGTT3` | A free card pack for you and for the friend who invited you, per the app's invite text | Which pack, its value and whether you must buy first aren't published | 2026-11-17 |
+| IcyBox Rips | `GRAILCODES` | A free pack for joining | Enter it at signup or within 7 days; the app doesn't say which pack | 2026-12-29 |
 
 ## Packed promo code (referral code): HMZL7V
 
@@ -46,6 +47,10 @@ Vaultr promo code goldenhit778: it's a referral code, and it gets you a free Lit
 ## Fast Rips referral code (invite code): MWWGTT3
 
 Fast Rips referral code MWWGTT3: the app calls it an invite code, and it gets a free card pack for you and for the friend who invited you, per the app's invite text. Enter `MWWGTT3` when Fast Rips asks for an invite code at sign-up, using a mobile number from a phone carrier (referrals don't count on internet phone numbers). One real Pokemon card per pack, raw or PSA-graded, from $1 to $200. US only, 18+. [Full steps](https://grailcodes.com/codes/fast-rips)
+
+## IcyBox Rips promo code (referral code): GRAILCODES
+
+IcyBox Rips, once called IcyPop, is a card pack app for Pokemon, One Piece and sports cards, separate from IcyBox. Enter `GRAILCODES` when you sign up, or within 7 days, for a free pack. US only, 18+. [Full steps](https://grailcodes.com/codes/icybox-rips)
 
 ---
 
