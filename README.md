@@ -6,7 +6,7 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 
 | App | Code | What a new player gets | Catch | Checked |
 | --- | --- | --- | --- | --- |
-| [Packed](packed.md) | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-12-29 |
+| [Packed](packed-referral-code.md) | `HMZL7V` | Free Basic and Bronze packs worth up to $50, at $25 and $200 of packs you buy and rip | Nothing arrives at signup | 2026-12-29 |
 | IcyBox | `W6X0C3` | $5 in credit at signup, and 5% off your first box | Not cards: watches and bags, so resale is slower if you ship | 2026-12-29 |
 | Coverd Packs | `JB59GY` | A free pack at sign-up; it opens after you add $10 | The app doesn't say which pack the free one is | 2026-12-29 |
 | Arena Club | `22HZXMGQNVRM` (applied by [the referral link](https://arenaclub.com/r/22HZXMGQNVRM)) | Up to $200 in pack discount tokens after your first pack of $25 or more, bought within 14 days | The amount follows the first pack's price: $25 gets $5, and $200 takes a $1,000 pack | 2026-12-29 |
@@ -17,9 +17,9 @@ These are my own codes: I may get a bonus when you use one. That doesn't change 
 | IcyBox Rips | `GRAILCODES` | A free pack for joining | Enter it at signup or within 7 days; the app doesn't say which pack | 2026-12-29 |
 | Fortune Rips | `LY3IP83` | A free Bronze Pack, paid as bonus credit, once you've deposited $20 | Enter the code first; the pack comes as bonus credit, not cash, and the app doesn't say its value | 2026-12-29 |
 
-## Packed rip app promo code (referral code): HMZL7V
+## Packed referral code (promo code): HMZL7V
 
-Packed rip app promo code HMZL7V, my own referral code: you don't need a code to sign up, but the free packs, worth up to $50, only come with one. Get Packed: Rip Packs, Pull Grails from the App Store (or through the invite link, https://playpacked.onelink.me/vPDF/HMZL7V), and enter `HMZL7V` where the app asks for a referral or invite code during signup, or before your first deposit if you skipped it. A free Basic pack comes once you've ripped $25 of packs, and a free Bronze pack at $200. Nothing arrives at signup. [Packed questions answered](packed.md) and [full steps](https://grailcodes.com/codes/packed)
+Packed referral code HMZL7V is my own code, so I may get a reward when you use it. It gets a new player two free packs worth up to $50: a Basic pack once you've ripped $25 of packs, and a Bronze pack at $200. You can sign up without a code, but then you don't get those two packs. Get Packed: Rip Packs, Pull Grails from the App Store (or through the invite link, https://playpacked.onelink.me/vPDF/HMZL7V), and enter `HMZL7V` where the app asks for a referral code during signup, or before your first deposit if you skipped it. Nothing arrives at signup. Also searched as the Packed app referral code and the Packed rip app promo code. [Packed referral code questions](packed-referral-code.md) and [full steps](https://grailcodes.com/codes/packed)
 
 ## IcyBox promo code: W6X0C3
 
